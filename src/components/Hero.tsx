@@ -193,7 +193,7 @@ export default function Hero() {
           <div className="relative rounded-2xl overflow-hidden border border-stake-border shadow-[0_0_60px_rgba(0,230,118,0.1)]">
             <div className="aspect-video bg-stake-card flex items-center justify-center">
               <iframe
-                src="https://www.youtube.com/embed/dQw4w9WgXcQ?autoplay=0&mute=1&controls=1&rel=0"
+                src="https://www.youtube.com/embed/1P3PCATq-Tg?autoplay=0&mute=1&controls=1&rel=0"
                 title="Stake Casino Official Promo Video"
                 className="w-full h-full"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"

@@ -157,7 +157,7 @@ export default function AboutStake() {
             <div className="rounded-2xl overflow-hidden border border-stake-border">
               <div className="aspect-video bg-stake-card">
                 <iframe
-                  src="https://www.youtube.com/embed/dQw4w9WgXcQ?rel=0&modestbranding=1"
+                  src="https://www.youtube.com/embed/1P3PCATq-Tg?rel=0&modestbranding=1"
                   title="Stake.com Overview — The World's Largest Crypto Casino"
                   className="w-full h-full"
                   allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
