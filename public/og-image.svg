@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="ogTitle ogDesc">
+  <title id="ogTitle">Stake Lossback  Up to 20% weekly cash back</title>
+  <desc id="ogDesc">Exclusive VIP lossback deal for Stake.com high rollers and whales.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a1219"/>
+      <stop offset="50%" style="stop-color:#0f1923"/>
+      <stop offset="100%" style="stop-color:#1a2634"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" style="stop-color:#00e676;stop-opacity:0"/>
+      <stop offset="50%" style="stop-color:#1fff6e;stop-opacity:0.35"/>
+      <stop offset="100%" style="stop-color:#00e676;stop-opacity:0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="0" y="280" width="1200" height="120" fill="url(#glow)"/>
+  <text x="60" y="200" fill="#ffffff" font-family="Inter, system-ui, sans-serif" font-size="56" font-weight="800">Stake Lossback</text>
+  <text x="60" y="280" fill="#00e676" font-family="Inter, system-ui, sans-serif" font-size="44" font-weight="700">Up to 20% weekly cash back</text>
+  <text x="60" y="360" fill="#94a3b8" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="400">VIP deal · High rollers · Crypto · No wagering</text>
+  <text x="60" y="520" fill="#64748b" font-family="Inter, system-ui, sans-serif" font-size="22">stake-lossback.com</text>
+</svg>
