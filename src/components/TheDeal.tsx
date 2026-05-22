@@ -1,7 +1,7 @@
 import { motion, useInView } from 'framer-motion'
 import { useRef } from 'react'
 
-const TELEGRAM_URL = 'https://t.me/lossbackstake'
+const TELEGRAM_URL = 'https://t.me/hugo_lossback_bot'
 
 function AnimatedSection({ children, delay = 0, className = '' }: { children: React.ReactNode; delay?: number; className?: string }) {
   const ref = useRef(null)
@@ -23,7 +23,7 @@ const steps = [
   {
     number: 1,
     title: 'Contact Hugo on Telegram',
-    desc: 'Send a message to @lossbackstake on Telegram. Introduce yourself and briefly describe your playing volume. Hugo is responsive and typically replies within hours.',
+    desc: 'Send a message to @hugo_lossback_bot on Telegram. Introduce yourself and briefly describe your playing volume. Hugo is responsive and typically replies within hours.',
     icon: '💬',
   },
   {
@@ -121,7 +121,10 @@ export default function TheDeal() {
                 </div>
               </div>
               <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" className="btn-secondary w-full mt-6 justify-center text-sm">
-                Apply for High Roller
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.941z"/>
+                </svg>
+                Claim My Deal
               </a>
             </div>
 
@@ -154,7 +157,10 @@ export default function TheDeal() {
                 </div>
               </div>
               <a href={TELEGRAM_URL} target="_blank" rel="noopener noreferrer" className="btn-primary w-full mt-6 justify-center text-sm animate-pulse-green">
-                Apply for Whale Tier
+                <svg className="w-4 h-4" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.894 8.221-1.97 9.28c-.145.658-.537.818-1.084.508l-3-2.21-1.447 1.394c-.16.16-.295.295-.605.295l.213-3.053 5.56-5.023c.242-.213-.054-.333-.373-.12l-6.871 4.326-2.962-.924c-.643-.204-.657-.643.136-.953l11.57-4.461c.537-.194 1.006.131.833.941z"/>
+                </svg>
+                Claim My Deal
               </a>
             </div>
           </div>

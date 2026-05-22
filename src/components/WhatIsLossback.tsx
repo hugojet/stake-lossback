@@ -48,7 +48,7 @@ export default function WhatIsLossback() {
           <AnimatedSection>
             <div className="prose-custom space-y-6 text-slate-300 leading-relaxed">
               <p className="text-lg">
-                A <strong className="text-white">stake lossback</strong> deal is a cash rebate program
+                A <strong className="text-white">stake lossback</strong> deal is a cash-back program
                 where a fixed percentage of your total net losses over a defined period — typically weekly
                 — is returned to your account in cryptocurrency. It is one of the most valuable deals
                 available to serious, high-volume players on Stake.com, and it is not offered publicly to

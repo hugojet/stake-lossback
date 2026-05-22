@@ -2,7 +2,7 @@
 export const faqs = [
   {
     q: 'What is Stake lossback?',
-    a: `Stake lossback is a cash rebate program where a percentage of your net losses over a defined period — typically one week — is returned directly to your Stake account in cryptocurrency. Unlike a bonus or promotional credit, lossback is real money with zero wagering requirements. If you lost $5,000 in a week and your lossback rate is 20%, you receive $1,000 back, no strings attached. The stake lossback deal through Hugo is one of the most generous structures available, offering up to 20% for qualifying whale-tier players.`,
+    a: `Stake lossback is a cash-back program where a percentage of your net losses over a defined period — typically one week — is returned directly to your Stake account in cryptocurrency. Unlike a bonus or promotional credit, lossback is real money with zero wagering requirements. If you lost $5,000 in a week and your lossback rate is 20%, you receive $1,000 back, no strings attached. The stake lossback deal through Hugo is one of the most generous structures available, offering up to 20% for qualifying whale-tier players.`,
   },
   {
     q: 'How is lossback different from a standard casino bonus?',
@@ -10,7 +10,7 @@ export const faqs = [
   },
   {
     q: 'Who qualifies for the 20% lossback deal?',
-    a: `The 20% lossback rate is available to Whale-tier players who wager $200,000 or more per month on Stake.com. Players wagering between $50,000 and $200,000 per month qualify for the High Roller tier at 10% lossback. To activate either deal, you need to contact Hugo via Telegram at @lossbackstake, provide basic proof of your wagering history (screenshots of your Stake stats page are sufficient), and Hugo will configure the deal with the Stake VIP team within 24–48 hours. There is no lengthy application process or waiting period.`,
+    a: `The 20% lossback rate is available to Whale-tier players who wager $200,000 or more per month on Stake.com. Players wagering between $50,000 and $200,000 per month qualify for the High Roller tier at 10% lossback. To activate either deal, you need to contact Hugo via Telegram at @hugo_lossback_bot, provide basic proof of your wagering history (screenshots of your Stake stats page are sufficient), and Hugo will configure the deal with the Stake VIP team within 24–48 hours. There is no lengthy application process or waiting period.`,
   },
   {
     q: 'Is this offer available worldwide?',
@@ -22,7 +22,7 @@ export const faqs = [
   },
   {
     q: 'Is Hugo an official Stake representative?',
-    a: `Hugo is an authorized Stake.com campaign manager — a verified partner role within Stake's business structure. Campaign managers are not the same as standard affiliates; they have a direct B2B relationship with Stake's VIP operations team and are authorized to onboard and manage high-value players with custom deal structures. This is why Hugo can offer lossback rates and onboarding speeds that are simply not accessible through standard affiliate links or public VIP progression. Hugo's status can be verified by messaging his Telegram handle @lossbackstake.`,
+    a: `Hugo is an authorized Stake.com campaign manager — a verified partner role within Stake's business structure. Campaign managers are not the same as standard affiliates; they have a direct B2B relationship with Stake's VIP operations team and are authorized to onboard and manage high-value players with custom deal structures. This is why Hugo can offer lossback rates and onboarding speeds that are simply not accessible through standard affiliate links or public VIP progression. Hugo's status can be verified by messaging his Telegram handle @hugo_lossback_bot.`,
   },
   {
     q: 'What games count toward my wager for lossback calculation?',
